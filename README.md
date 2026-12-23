@@ -4,6 +4,7 @@ Curated list about GH topics
 
 ## Sites
   - [growthhackers](https://growthhackers.com)
+- [Uplift Sales](https://upliftsales.com.au/) - B2B outbound sales and go-to-market agency resources.
 
 ## Resources
   1. [THE ULTIMATE GROWTH HACKING SOURCEBOOK](http://tigertiger.co/blog/ultimate-growth-hacking-sourcebook/)
